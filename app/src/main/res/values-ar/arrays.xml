@@ -38,4 +38,18 @@
         <item>4000</item>
         <item>5000</item>
     </string-array>
+    <string-array name="screenshot_delay_entries">
+        <item>0.5 ثانية (فيديو سلس)</item>
+        <item>1 ثانية (سريع)</item>
+        <item>2 ثانية (الافتراضي)</item>
+        <item>3 ثواني (بطيء)</item>
+        <item>5 ثواني (بطيء جداً)</item>
+    </string-array>
+    <string-array name="screenshot_delay_values">
+        <item>500</item>
+        <item>1000</item>
+        <item>2000</item>
+        <item>3000</item>
+        <item>5000</item>
+    </string-array>
 </resources>

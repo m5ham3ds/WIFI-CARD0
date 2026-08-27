@@ -49,6 +49,14 @@
             app:entryValues="@array/delay_values"
             app:defaultValue="3000"
             app:useSimpleSummaryProvider="true" />
+        <ListPreference
+            app:key="screenshot_delay"
+            app:title="@string/pref_screenshot_delay"
+            app:summary="@string/pref_screenshot_delay_summary"
+            app:entries="@array/screenshot_delay_entries"
+            app:entryValues="@array/screenshot_delay_values"
+            app:defaultValue="2000"
+            app:useSimpleSummaryProvider="true" />
         <Preference
             app:key="reset_delays"
             app:title="@string/pref_reset_delays"

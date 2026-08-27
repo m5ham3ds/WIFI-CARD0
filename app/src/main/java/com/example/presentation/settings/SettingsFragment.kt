@@ -53,11 +53,13 @@ class SettingsFragment : PreferenceFragmentCompat() {
             prefs.edit()
                 .putString("page_load_delay", "2000")
                 .putString("card_test_delay", "3000")
+                .putString("screenshot_delay", "2000")
                 .apply()
             
             // Also reset UI programmatically
             (findPreference<androidx.preference.ListPreference>("page_load_delay"))?.value = "2000"
             (findPreference<androidx.preference.ListPreference>("card_test_delay"))?.value = "3000"
+            (findPreference<androidx.preference.ListPreference>("screenshot_delay"))?.value = "2000"
             
             com.example.util.ToastHelper.showSuccessToast(requireContext(), getString(R.string.msg_reset_success))
             true

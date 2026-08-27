@@ -783,8 +783,10 @@ class TestService : Service(), KoinComponent {
     private fun startScreenshotLoop() {
         screenshotJob?.cancel()
         screenshotJob = serviceScope.launch {
+            val prefs = androidx.preference.PreferenceManager.getDefaultSharedPreferences(this@TestService)
             while (true) {
-                delay(2000)
+                val delayMs = prefs.getString("screenshot_delay", "2000")?.toLongOrNull() ?: 2000L
+                delay(delayMs)
                 val bitmap = captureScreenshot()
                 if (bitmap != null) {
                     withContext(Dispatchers.IO) {
